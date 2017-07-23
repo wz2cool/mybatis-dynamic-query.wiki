@@ -1,1 +1,1 @@
-Welcome to the mybatis-dynamic-query wiki!
+This wiki is used to track practices for the mybatis-dynamic-query. See the list at right for the current pages.
